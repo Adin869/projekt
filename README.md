@@ -1,1 +1,1 @@
-# projekt
+# polugodi-nji-projekt
